@@ -2,4 +2,8 @@
 
 OH NO AN EDIT TO PULL!
 
+<<<<<<< HEAD
 No diggity.
+=======
+Oops i did it again.
+>>>>>>> 7542fbec25db3d91aeaeeeddf546016e54753cb1
