@@ -1,8 +1,10 @@
-# New-GGmailVacationSettingsObj
+# <a name="TopOfPage"></a>New-GGmailVacationSettingsObj
 
 ## SYNOPSIS
-{{Fill in the Synopsis}}
+{{Fill in the Synopsis}}  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
+<br>
 ## SYNTAX
 
 ```
@@ -10,11 +12,15 @@ New-GGmailVacationSettingsObj [[-EnableAutoReply] <Boolean>] [[-EndTime] <Int64>
  [[-ResponseBodyHtml] <String>] [[-ResponseBodyPlainText] <String>] [[-ResponseSubject] <String>]
  [[-RestrictToContacts] <Boolean>] [[-RestrictToDomain] <Boolean>] [[-StartTime] <Int64>] [-WhatIf] [-Confirm]
  [<CommonParameters>]
-```
+```  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
+<br>
 ## DESCRIPTION
-{{Fill in the Description}}
+{{Fill in the Description}}  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
+<br>
 ## EXAMPLES
 
 ### Example 1
@@ -22,8 +28,10 @@ New-GGmailVacationSettingsObj [[-EnableAutoReply] <Boolean>] [[-EndTime] <Int64>
 PS C:\> {{ Add example code here }}
 ```
 
-{{ Add example description here }}
+{{ Add example description here }}  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
+<br>
 ## PARAMETERS
 
 ### -EnableAutoReply
@@ -186,20 +194,30 @@ Accept wildcard characters: False
 
 ### CommonParameters
 This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
-For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
+<br>
 ## INPUTS
 
 ### System.Nullable`1[[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
 System.Nullable`1[[System.Int64, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
 System.String
+  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
-
+<br>
 ## OUTPUTS
 
 ### Google.Apis.Gmail.v1.Data.VacationSettings
+  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
+<br>
+## NOTES  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
-## NOTES
-
+<br>
 ## RELATED LINKS
+
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>

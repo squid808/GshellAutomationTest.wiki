@@ -1,19 +1,25 @@
-# Delete-GGmailV1UsersLabels
+# <a name="TopOfPage"></a>Delete-GGmailV1UsersLabels
 
 ## SYNOPSIS
-Immediately and permanently deletes the specified label and removes it from any messages and threads that it is applied to.
+Immediately and permanently deletes the specified label and removes it from any messages and threads that it is applied to.  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
+<br>
 ## SYNTAX
 
 ```
 Delete-GGmailV1UsersLabels [-UserId] <String> [-Id] <String>
  [-StandardQueryParams <GmailStandardQueryParameters>] [[-TargetUserEmail] <String>] [[-GAuthId] <String>]
  [-WhatIf] [-Confirm] [<CommonParameters>]
-```
+```  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
+<br>
 ## DESCRIPTION
-Immediately and permanently deletes the specified label and removes it from any messages and threads that it is applied to.
+Immediately and permanently deletes the specified label and removes it from any messages and threads that it is applied to.  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
+<br>
 ## EXAMPLES
 
 ### EXAMPLE 1
@@ -21,8 +27,10 @@ Immediately and permanently deletes the specified label and removes it from any 
 PS C:\> Delete-GGmailV1UsersLabels -UserId $SomeUserIdStringObj -Id $SomeIdStringObj
 ```
 
-This automatically generated example shows a minimal way to call this cmdlet.
+This automatically generated example shows a minimal way to call this cmdlet.  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
+<br>
 ## PARAMETERS
 
 ### -GAuthId
@@ -134,8 +142,10 @@ Accept wildcard characters: False
 
 ### CommonParameters
 This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
-For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
+<br>
 ## INPUTS
 
 ### System.String
@@ -149,14 +159,22 @@ The email account to be targeted by the service account.
 
 ### System.String
 The user's email address.
-The special value me can be used to indicate the authenticated user.
+The special value me can be used to indicate the authenticated user.  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
-## OUTPUTS
+<br>
+## OUTPUTS  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
+<br>
 ## NOTES
-Part of the gShell Project, relating to the Google Directory API; see Related Links or use the -Online parameter.
+Part of the gShell Project, relating to the Google Directory API; see Related Links or use the -Online parameter.  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
+<br>
 ## RELATED LINKS
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
 
+
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>

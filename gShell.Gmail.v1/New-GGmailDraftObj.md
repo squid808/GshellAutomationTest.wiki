@@ -1,17 +1,23 @@
-# New-GGmailDraftObj
+# <a name="TopOfPage"></a>New-GGmailDraftObj
 
 ## SYNOPSIS
-{{Fill in the Synopsis}}
+{{Fill in the Synopsis}}  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
+<br>
 ## SYNTAX
 
 ```
 New-GGmailDraftObj [[-Id] <String>] [[-Message] <Message>] [-WhatIf] [-Confirm] [<CommonParameters>]
-```
+```  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
+<br>
 ## DESCRIPTION
-{{Fill in the Description}}
+{{Fill in the Description}}  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
+<br>
 ## EXAMPLES
 
 ### Example 1
@@ -19,8 +25,10 @@ New-GGmailDraftObj [[-Id] <String>] [[-Message] <Message>] [-WhatIf] [-Confirm] 
 PS C:\> {{ Add example code here }}
 ```
 
-{{ Add example description here }}
+{{ Add example description here }}  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
+<br>
 ## PARAMETERS
 
 ### -Id
@@ -86,19 +94,29 @@ Accept wildcard characters: False
 
 ### CommonParameters
 This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
-For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
+<br>
 ## INPUTS
 
 ### System.String
 Google.Apis.Gmail.v1.Data.Message
+  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
-
+<br>
 ## OUTPUTS
 
 ### Google.Apis.Gmail.v1.Data.Draft
+  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
+<br>
+## NOTES  
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
-## NOTES
-
+<br>
 ## RELATED LINKS
+
+<div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
