@@ -4,7 +4,7 @@
 Deletes many messages by message ID.  
 <div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
-<br>
+
 ## SYNTAX
 
 ### WithBody (Default)
@@ -22,13 +22,13 @@ BatchDelete-GGmailV1UsersMessages [-UserId] <String> [-Ids <System.Collections.G
 ```  
 <div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
-<br>
+
 ## DESCRIPTION
 Deletes many messages by message ID.
 Provides no guarantees that messages were not already deleted or even existed at all.  
 <div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
-<br>
+
 ## EXAMPLES
 
 ### EXAMPLE 1
@@ -46,7 +46,7 @@ PS C:\> BatchDelete-GGmailV1UsersMessages -UserId $SomeUserIdStringObj
 This automatically generated example shows a minimal way to call this cmdlet.  
 <div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
-<br>
+
 ## PARAMETERS
 
 ### -Body
@@ -176,7 +176,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).  
 <div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
-<br>
+
 ## INPUTS
 
 ### Google.Apis.Gmail.v1.Data.BatchDeleteMessagesRequest
@@ -193,16 +193,16 @@ The user's email address.
 The special value me can be used to indicate the authenticated user.  
 <div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
-<br>
+
 ## OUTPUTS  
 <div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
-<br>
+
 ## NOTES
 Part of the gShell Project, relating to the Google Directory API; see Related Links or use the -Online parameter.  
 <div style="border-top:1px solid"><sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub></div>
 
-<br>
+
 ## RELATED LINKS
 
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
