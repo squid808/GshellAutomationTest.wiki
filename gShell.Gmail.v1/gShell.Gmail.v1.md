@@ -1,5 +1,5 @@
 
-# <a name="TopOfPage"></a> gShell.Gmail.v1
+# <a name="topofpage"></a> gShell.Gmail.v1
 ## Description
 Access Gmail mailboxes including sending user email.
 
@@ -9,7 +9,7 @@ This document is representative of gShell.Gmail.v1 (version 1.30.1034-alpha01), 
 ## Installation
 For installation, please visit [gShell.Gmail.v1 in the PowerShell Gallery](https://www.powershellgallery.com/packages/gShell.Gmail.v1/1.30.1034-alpha01).
 
-# <a name="ModuleList"></a>Cmdlet Index
+# <a name="methodcmdlets"></a>Cmdlet Index
 ## <a name="Users"></a>Users
 <dl>
   <dt>[[GetProfile-GGmailV1Users]]</dt>    <dd>Gets the current user's Gmail profile.</dd>
@@ -17,7 +17,7 @@ For installation, please visit [gShell.Gmail.v1 in the PowerShell Gallery](https
   <dt>[[Watch-GGmailV1Users]]</dt>    <dd>Set up or update a push notification watch on the given user mailbox.</dd>
 </dl>
 
-<sub>[Back To Top](#TopOfPage) | [[API Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#topofpage) | [[API Modules Index|ModulesIndex]]</sub>
 
 ## <a name="Users.Drafts"></a>Users.Drafts
 <dl>
@@ -29,14 +29,14 @@ For installation, please visit [gShell.Gmail.v1 in the PowerShell Gallery](https
   <dt>[[Update-GGmailV1UsersDrafts]]</dt>    <dd>Replaces a draft's content.</dd>
 </dl>
 
-<sub>[Back To Top](#TopOfPage) | [[API Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#topofpage) | [[API Modules Index|ModulesIndex]]</sub>
 
 ## <a name="Users.History"></a>Users.History
 <dl>
   <dt>[[List-GGmailV1UsersHistory]]</dt>    <dd>Lists the history of all changes to the given mailbox.</dd>
 </dl>
 
-<sub>[Back To Top](#TopOfPage) | [[API Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#topofpage) | [[API Modules Index|ModulesIndex]]</sub>
 
 ## <a name="Users.Labels"></a>Users.Labels
 <dl>
@@ -48,7 +48,7 @@ For installation, please visit [gShell.Gmail.v1 in the PowerShell Gallery](https
   <dt>[[Update-GGmailV1UsersLabels]]</dt>    <dd>Updates the specified label.</dd>
 </dl>
 
-<sub>[Back To Top](#TopOfPage) | [[API Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#topofpage) | [[API Modules Index|ModulesIndex]]</sub>
 
 ## <a name="Users.Messages"></a>Users.Messages
 <dl>
@@ -65,14 +65,14 @@ For installation, please visit [gShell.Gmail.v1 in the PowerShell Gallery](https
   <dt>[[Untrash-GGmailV1UsersMessages]]</dt>    <dd>Removes the specified message from the trash.</dd>
 </dl>
 
-<sub>[Back To Top](#TopOfPage) | [[API Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#topofpage) | [[API Modules Index|ModulesIndex]]</sub>
 
 ## <a name="Users.Messages.Attachments"></a>Users.Messages.Attachments
 <dl>
   <dt>[[Get-GGmailV1UsersMessagesAttachments]]</dt>    <dd>Gets the specified message attachment.</dd>
 </dl>
 
-<sub>[Back To Top](#TopOfPage) | [[API Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#topofpage) | [[API Modules Index|ModulesIndex]]</sub>
 
 ## <a name="Users.Settings"></a>Users.Settings
 <dl>
@@ -86,7 +86,7 @@ For installation, please visit [gShell.Gmail.v1 in the PowerShell Gallery](https
   <dt>[[UpdateVacation-GGmailV1UsersSettings]]</dt>    <dd>Updates vacation responder settings.</dd>
 </dl>
 
-<sub>[Back To Top](#TopOfPage) | [[API Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#topofpage) | [[API Modules Index|ModulesIndex]]</sub>
 
 ## <a name="Users.Settings.Filters"></a>Users.Settings.Filters
 <dl>
@@ -96,7 +96,7 @@ For installation, please visit [gShell.Gmail.v1 in the PowerShell Gallery](https
   <dt>[[List-GGmailV1UsersSettingsFilters]]</dt>    <dd>Lists the message filters of a Gmail user.</dd>
 </dl>
 
-<sub>[Back To Top](#TopOfPage) | [[API Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#topofpage) | [[API Modules Index|ModulesIndex]]</sub>
 
 ## <a name="Users.Settings.ForwardingAddresses"></a>Users.Settings.ForwardingAddresses
 <dl>
@@ -106,7 +106,7 @@ For installation, please visit [gShell.Gmail.v1 in the PowerShell Gallery](https
   <dt>[[List-GGmailV1UsersSettingsForwardingAddresses]]</dt>    <dd>Lists the forwarding addresses for the specified account.</dd>
 </dl>
 
-<sub>[Back To Top](#TopOfPage) | [[API Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#topofpage) | [[API Modules Index|ModulesIndex]]</sub>
 
 ## <a name="Users.Settings.SendAs"></a>Users.Settings.SendAs
 <dl>
@@ -119,7 +119,7 @@ For installation, please visit [gShell.Gmail.v1 in the PowerShell Gallery](https
   <dt>[[Verify-GGmailV1UsersSettingsSendAs]]</dt>    <dd>Sends a verification email to the specified send-as alias address.</dd>
 </dl>
 
-<sub>[Back To Top](#TopOfPage) | [[API Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#topofpage) | [[API Modules Index|ModulesIndex]]</sub>
 
 ## <a name="Users.Settings.SendAs.SmimeInfo"></a>Users.Settings.SendAs.SmimeInfo
 <dl>
@@ -130,7 +130,7 @@ For installation, please visit [gShell.Gmail.v1 in the PowerShell Gallery](https
   <dt>[[SetDefault-GGmailV1UsersSettingsSendAsSmimeInfo]]</dt>    <dd>Sets the default S/MIME config for the specified send-as alias.</dd>
 </dl>
 
-<sub>[Back To Top](#TopOfPage) | [[API Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#topofpage) | [[API Modules Index|ModulesIndex]]</sub>
 
 ## <a name="Users.Threads"></a>Users.Threads
 <dl>
@@ -142,9 +142,9 @@ For installation, please visit [gShell.Gmail.v1 in the PowerShell Gallery](https
   <dt>[[Untrash-GGmailV1UsersThreads]]</dt>    <dd>Removes the specified thread from the trash.</dd>
 </dl>
 
-<sub>[Back To Top](#TopOfPage) | [[API Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#topofpage) | [[API Modules Index|ModulesIndex]]</sub>
 
-## <a name="ObjectCmdlets"></a>New-Object Cmdlets  
+## <a name="objectcmdlets"></a>New-Object Cmdlets  
 These cmdlets provide easier access to objects you may need above.  
 * [[New-GGmailAutoForwardingObj]]  
 * [[New-GGmailBatchDeleteMessagesRequestObj]]  
