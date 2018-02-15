@@ -1,5 +1,5 @@
 # <a name="topofpage"></a>List-GGmailV1UsersSettingsSendAsSmimeInfo
-[Synopsis](#synopsis) | [Syntax](#syntax) | [Description](#description) | [Examples](#examples) | [Parameters](#parameters) | [Inputs](#inputs) | [Outputs](#outputs) | [Notes](#notes) | [Related Links](#related_links)
+[Synopsis](#synopsis) | [Syntax](#syntax) | [Description](#description) | [Examples](#examples) | [Parameters](#parameters) | [Inputs](#inputs) | [Outputs](#outputs) | [Notes](#notes) | [Related Links](#related-links)
 
 ## SYNOPSIS
 Lists S/MIME configs for the specified send-as alias.  
@@ -175,7 +175,12 @@ Part of the gShell Project, relating to the Google Directory API; see Related Li
 
 ## RELATED LINKS
 
-[[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
-
+[[Delete-GGmailV1UsersSettingsSendAsSmimeInfo]]  
+[[Get-GGmailV1UsersSettingsSendAsSmimeInfo]]  
+[[Insert-GGmailV1UsersSettingsSendAsSmimeInfo]]  
+[[SetDefault-GGmailV1UsersSettingsSendAsSmimeInfo]]
 
 <sub>[Back To Top](#topofpage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[API Modules Index|ModulesIndex]]</sub>
+
+
+

@@ -1,5 +1,5 @@
 # <a name="topofpage"></a>Get-GGmailV1UsersDrafts
-[Synopsis](#synopsis) | [Syntax](#syntax) | [Description](#description) | [Examples](#examples) | [Parameters](#parameters) | [Inputs](#inputs) | [Outputs](#outputs) | [Notes](#notes) | [Related Links](#related_links)
+[Synopsis](#synopsis) | [Syntax](#syntax) | [Description](#description) | [Examples](#examples) | [Parameters](#parameters) | [Inputs](#inputs) | [Outputs](#outputs) | [Notes](#notes) | [Related Links](#related-links)
 
 ## SYNOPSIS
 Gets the specified draft.  
@@ -194,7 +194,13 @@ Part of the gShell Project, relating to the Google Directory API; see Related Li
 
 ## RELATED LINKS
 
-[[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
-
+[[Create-GGmailV1UsersDrafts]]  
+[[Delete-GGmailV1UsersDrafts]]  
+[[List-GGmailV1UsersDrafts]]  
+[[Send-GGmailV1UsersDrafts]]  
+[[Update-GGmailV1UsersDrafts]]
 
 <sub>[Back To Top](#topofpage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[API Modules Index|ModulesIndex]]</sub>
+
+
+

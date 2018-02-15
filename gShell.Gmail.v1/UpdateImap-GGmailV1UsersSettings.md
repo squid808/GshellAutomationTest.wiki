@@ -1,5 +1,5 @@
 # <a name="topofpage"></a>UpdateImap-GGmailV1UsersSettings
-[Synopsis](#synopsis) | [Syntax](#syntax) | [Description](#description) | [Examples](#examples) | [Parameters](#parameters) | [Inputs](#inputs) | [Outputs](#outputs) | [Notes](#notes) | [Related Links](#related_links)
+[Synopsis](#synopsis) | [Syntax](#syntax) | [Description](#description) | [Examples](#examples) | [Parameters](#parameters) | [Inputs](#inputs) | [Outputs](#outputs) | [Notes](#notes) | [Related Links](#related-links)
 
 ## SYNOPSIS
 Updates IMAP settings.  
@@ -253,7 +253,15 @@ Part of the gShell Project, relating to the Google Directory API; see Related Li
 
 ## RELATED LINKS
 
-[[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
-
+[[GetAutoForwarding-GGmailV1UsersSettings]]  
+[[GetImap-GGmailV1UsersSettings]]  
+[[GetPop-GGmailV1UsersSettings]]  
+[[GetVacation-GGmailV1UsersSettings]]  
+[[UpdateAutoForwarding-GGmailV1UsersSettings]]  
+[[UpdatePop-GGmailV1UsersSettings]]  
+[[UpdateVacation-GGmailV1UsersSettings]]
 
 <sub>[Back To Top](#topofpage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[API Modules Index|ModulesIndex]]</sub>
+
+
+

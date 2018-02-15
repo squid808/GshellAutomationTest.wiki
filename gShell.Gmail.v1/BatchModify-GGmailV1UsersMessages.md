@@ -1,5 +1,5 @@
 # <a name="topofpage"></a>BatchModify-GGmailV1UsersMessages
-[Synopsis](#synopsis) | [Syntax](#syntax) | [Description](#description) | [Examples](#examples) | [Parameters](#parameters) | [Inputs](#inputs) | [Outputs](#outputs) | [Notes](#notes) | [Related Links](#related_links)
+[Synopsis](#synopsis) | [Syntax](#syntax) | [Description](#description) | [Examples](#examples) | [Parameters](#parameters) | [Inputs](#inputs) | [Outputs](#outputs) | [Notes](#notes) | [Related Links](#related-links)
 
 ## SYNOPSIS
 Modifies the labels on the specified messages.  
@@ -239,7 +239,18 @@ Part of the gShell Project, relating to the Google Directory API; see Related Li
 
 ## RELATED LINKS
 
-[[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
-
+[[BatchDelete-GGmailV1UsersMessages]]  
+[[Delete-GGmailV1UsersMessages]]  
+[[Get-GGmailV1UsersMessages]]  
+[[Import-GGmailV1UsersMessages]]  
+[[Insert-GGmailV1UsersMessages]]  
+[[List-GGmailV1UsersMessages]]  
+[[Modify-GGmailV1UsersMessages]]  
+[[Send-GGmailV1UsersMessages]]  
+[[Trash-GGmailV1UsersMessages]]  
+[[Untrash-GGmailV1UsersMessages]]
 
 <sub>[Back To Top](#topofpage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[API Modules Index|ModulesIndex]]</sub>
+
+
+

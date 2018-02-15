@@ -1,5 +1,5 @@
 # <a name="topofpage"></a>New-GGmailSmimeInfoObj
-[Synopsis](#synopsis) | [Syntax](#syntax) | [Description](#description) | [Examples](#examples) | [Parameters](#parameters) | [Inputs](#inputs) | [Outputs](#outputs) | [Notes](#notes) | [Related Links](#related_links)
+[Synopsis](#synopsis) | [Syntax](#syntax) | [Description](#description) | [Examples](#examples) | [Parameters](#parameters) | [Inputs](#inputs) | [Outputs](#outputs) | [Notes](#notes) | [Related Links](#related-links)
 
 ## SYNOPSIS
 {{Fill in the Synopsis}}  
@@ -200,5 +200,7 @@ System.Nullable`1[[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, P
 
 
 ## RELATED LINKS
+
+[[]]
 
 <sub>[Back To Top](#topofpage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[API Modules Index|ModulesIndex]]</sub>

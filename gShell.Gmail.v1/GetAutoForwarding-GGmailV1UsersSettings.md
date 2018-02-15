@@ -1,5 +1,5 @@
 # <a name="topofpage"></a>GetAutoForwarding-GGmailV1UsersSettings
-[Synopsis](#synopsis) | [Syntax](#syntax) | [Description](#description) | [Examples](#examples) | [Parameters](#parameters) | [Inputs](#inputs) | [Outputs](#outputs) | [Notes](#notes) | [Related Links](#related_links)
+[Synopsis](#synopsis) | [Syntax](#syntax) | [Description](#description) | [Examples](#examples) | [Parameters](#parameters) | [Inputs](#inputs) | [Outputs](#outputs) | [Notes](#notes) | [Related Links](#related-links)
 
 ## SYNOPSIS
 Gets the auto-forwarding setting for the specified account.  
@@ -157,7 +157,15 @@ Part of the gShell Project, relating to the Google Directory API; see Related Li
 
 ## RELATED LINKS
 
-[[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
-
+[[GetImap-GGmailV1UsersSettings]]  
+[[GetPop-GGmailV1UsersSettings]]  
+[[GetVacation-GGmailV1UsersSettings]]  
+[[UpdateAutoForwarding-GGmailV1UsersSettings]]  
+[[UpdateImap-GGmailV1UsersSettings]]  
+[[UpdatePop-GGmailV1UsersSettings]]  
+[[UpdateVacation-GGmailV1UsersSettings]]
 
 <sub>[Back To Top](#topofpage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[API Modules Index|ModulesIndex]]</sub>
+
+
+

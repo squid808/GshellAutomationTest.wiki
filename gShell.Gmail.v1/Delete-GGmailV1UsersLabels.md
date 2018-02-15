@@ -1,5 +1,5 @@
 # <a name="topofpage"></a>Delete-GGmailV1UsersLabels
-[Synopsis](#synopsis) | [Syntax](#syntax) | [Description](#description) | [Examples](#examples) | [Parameters](#parameters) | [Inputs](#inputs) | [Outputs](#outputs) | [Notes](#notes) | [Related Links](#related_links)
+[Synopsis](#synopsis) | [Syntax](#syntax) | [Description](#description) | [Examples](#examples) | [Parameters](#parameters) | [Inputs](#inputs) | [Outputs](#outputs) | [Notes](#notes) | [Related Links](#related-links)
 
 ## SYNOPSIS
 Immediately and permanently deletes the specified label and removes it from any messages and threads that it is applied to.  
@@ -175,7 +175,13 @@ Part of the gShell Project, relating to the Google Directory API; see Related Li
 
 ## RELATED LINKS
 
-[[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
-
+[[Create-GGmailV1UsersLabels]]  
+[[Get-GGmailV1UsersLabels]]  
+[[List-GGmailV1UsersLabels]]  
+[[Patch-GGmailV1UsersLabels]]  
+[[Update-GGmailV1UsersLabels]]
 
 <sub>[Back To Top](#topofpage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[API Modules Index|ModulesIndex]]</sub>
+
+
+
