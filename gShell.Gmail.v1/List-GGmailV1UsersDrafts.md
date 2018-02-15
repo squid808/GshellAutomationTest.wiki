@@ -2,7 +2,7 @@
 
 ## SYNOPSIS
 Lists the drafts in the user's mailbox.  
-<sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[API Modules Index|ModulesIndex]]</sub>
 
 
 ## SYNTAX
@@ -12,12 +12,12 @@ List-GGmailV1UsersDrafts [-UserId] <String> [[-IncludeSpamTrash] <Boolean>] [[-M
  [[-Q] <String>] [-StandardQueryParams <GmailStandardQueryParameters>] [[-TargetUserEmail] <String>]
  [[-GAuthId] <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```  
-<sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[API Modules Index|ModulesIndex]]</sub>
 
 
 ## DESCRIPTION
 Lists the drafts in the user's mailbox.  
-<sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[API Modules Index|ModulesIndex]]</sub>
 
 
 ## EXAMPLES
@@ -28,7 +28,7 @@ PS C:\> List-GGmailV1UsersDrafts -UserId $SomeUserIdStringObj
 ```
 
 This automatically generated example shows a minimal way to call this cmdlet.  
-<sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[API Modules Index|ModulesIndex]]</sub>
 
 
 ## PARAMETERS
@@ -175,7 +175,7 @@ Accept wildcard characters: False
 ### CommonParameters
 This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
 For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).  
-<sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[API Modules Index|ModulesIndex]]</sub>
 
 
 ## INPUTS
@@ -200,16 +200,16 @@ The email account to be targeted by the service account.
 ### System.String
 The user's email address.
 The special value me can be used to indicate the authenticated user.  
-<sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[API Modules Index|ModulesIndex]]</sub>
 
 
 ## OUTPUTS  
-<sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[API Modules Index|ModulesIndex]]</sub>
 
 
 ## NOTES
 Part of the gShell Project, relating to the Google Directory API; see Related Links or use the -Online parameter.  
-<sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[API Modules Index|ModulesIndex]]</sub>
 
 
 ## RELATED LINKS
@@ -217,4 +217,4 @@ Part of the gShell Project, relating to the Google Directory API; see Related Li
 [[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
 
 
-<sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[Modules Index|ModulesIndex]]</sub>
+<sub>[Back To Top](#TopOfPage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[API Modules Index|ModulesIndex]]</sub>
