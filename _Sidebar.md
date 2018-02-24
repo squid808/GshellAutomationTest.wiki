@@ -1,6 +1,6 @@
 [[Home]]  
 [[Get Started|]]  
-[[API Module Index|ModuleIndex]]  
+[[API Modules Index|ModulesIndex]]  
 [[News]]  
 [[FAQ]]  
 [[Community]]  

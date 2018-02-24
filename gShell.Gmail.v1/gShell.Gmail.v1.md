@@ -3,11 +3,11 @@
 ## Description
 Access Gmail mailboxes including sending user email.
 
-## Version: 1.300.1034-alpha04
-This document is representative of gShell.Gmail.v1 (version 1.300.1034-alpha04), which is based on version 1.30.0.1034 of the Google.Apis.Gmail.v1 Client Library [available in Nuget](https://www.nuget.org/packages/Google.Apis.Gmail.v1/1.30.0.1034).
+## Version: 1.300.1034-alpha07
+This document is representative of gShell.Gmail.v1 (version 1.300.1034-alpha07), which is based on version 1.30.0.1034 of the Google.Apis.Gmail.v1 Client Library [available in Nuget](https://www.nuget.org/packages/Google.Apis.Gmail.v1/1.30.0.1034).
 
 ## Installation
-For installation, please visit [gShell.Gmail.v1 in the PowerShell Gallery](https://www.powershellgallery.com/packages/gShell.Gmail.v1/1.300.1034-alpha04).
+For installation, please visit [gShell.Gmail.v1 in the PowerShell Gallery](https://www.powershellgallery.com/packages/gShell.Gmail.v1/1.300.1034-alpha07).
 
 # <a name="methodcmdlets"></a>Cmdlet Index
 ## <a name="Users"></a>Users

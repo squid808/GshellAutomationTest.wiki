@@ -1,7 +1,15 @@
 # <a name="topofpage"></a> Modules
 Below is the list of APIs that have been processed by the [gShell Api Generator](https://github.com/squid808/gShellApiGenerator), along with the most recent successful version's documentation as well as the most recent attempted build status.
 
-## 
+## Stats
+
+#### Total APIs: 207
+
+#### Total Modules: 1
+
+#### Total Cmdlets: 85 
+
+## Modules
 
 [shieldBuilt]: https://img.shields.io/badge/-Built-green.svg "Build Succeeded"
 [shieldFailed]: https://img.shields.io/badge/-Failed-red.svg "Build Failed"
@@ -24,6 +32,7 @@ Below is the list of APIs that have been processed by the [gShell Api Generator]
 | Admin.Reports.reports_v1 | - | ![NA][shieldNA] |
 | AdSense.v1_4 | - | ![NA][shieldNA] |
 | AdSenseHost.v4_1 | - | ![NA][shieldNA] |
+<sub>[Back To Top](#topofpage)</sub>
 
 | Google API | Most Recent <br>Successful Version | Most Recent <br>Build Status |
 | ---------------------------------------- | :------------: | :------------: |
@@ -42,6 +51,7 @@ Below is the list of APIs that have been processed by the [gShell Api Generator]
 | Appengine.v1beta | - | ![NA][shieldNA] |
 | Appengine.v1beta4 | - | ![NA][shieldNA] |
 | Appengine.v1beta5 | - | ![NA][shieldNA] |
+<sub>[Back To Top](#topofpage)</sub>
 
 | Google API | Most Recent <br>Successful Version | Most Recent <br>Build Status |
 | ---------------------------------------- | :------------: | :------------: |
@@ -60,6 +70,7 @@ Below is the list of APIs that have been processed by the [gShell Api Generator]
 | CloudBuild.v1 | - | ![NA][shieldNA] |
 | CloudDebugger.v2 | - | ![NA][shieldNA] |
 | Clouderrorreporting.v1beta1 | - | ![NA][shieldNA] |
+<sub>[Back To Top](#topofpage)</sub>
 
 | Google API | Most Recent <br>Successful Version | Most Recent <br>Build Status |
 | ---------------------------------------- | :------------: | :------------: |
@@ -78,6 +89,7 @@ Below is the list of APIs that have been processed by the [gShell Api Generator]
 | CloudResourceManager.v1 | - | ![NA][shieldNA] |
 | CloudResourceManager.v1beta1 | - | ![NA][shieldNA] |
 | CloudResourceManager.v2beta1 | - | ![NA][shieldNA] |
+<sub>[Back To Top](#topofpage)</sub>
 
 | Google API | Most Recent <br>Successful Version | Most Recent <br>Build Status |
 | ---------------------------------------- | :------------: | :------------: |
@@ -96,6 +108,7 @@ Below is the list of APIs that have been processed by the [gShell Api Generator]
 | Compute.v1 | - | ![NA][shieldNA] |
 | ConsumerSurveys.v2 | - | ![NA][shieldNA] |
 | Container.v1 | - | ![NA][shieldNA] |
+<sub>[Back To Top](#topofpage)</sub>
 
 | Google API | Most Recent <br>Successful Version | Most Recent <br>Build Status |
 | ---------------------------------------- | :------------: | :------------: |
@@ -114,6 +127,7 @@ Below is the list of APIs that have been processed by the [gShell Api Generator]
 | DeploymentManager.v2 | - | ![NA][shieldNA] |
 | Deploymentmanager.v2beta | - | ![NA][shieldNA] |
 | DeploymentManagerAlpha.alpha | - | ![NA][shieldNA] |
+<sub>[Back To Top](#topofpage)</sub>
 
 | Google API | Most Recent <br>Successful Version | Most Recent <br>Build Status |
 | ---------------------------------------- | :------------: | :------------: |
@@ -132,6 +146,7 @@ Below is the list of APIs that have been processed by the [gShell Api Generator]
 | Drive.v2 | - | ![NA][shieldNA] |
 | Drive.v3 | - | ![NA][shieldNA] |
 | FirebaseDynamicLinks.v1 | - | ![NA][shieldNA] |
+<sub>[Back To Top](#topofpage)</sub>
 
 | Google API | Most Recent <br>Successful Version | Most Recent <br>Build Status |
 | ---------------------------------------- | :------------: | :------------: |
@@ -146,10 +161,11 @@ Below is the list of APIs that have been processed by the [gShell Api Generator]
 | GamesManagement.v1management | - | ![NA][shieldNA] |
 | Genomics.v1 | - | ![NA][shieldNA] |
 | Genomics.v1alpha2 | - | ![NA][shieldNA] |
-| Gmail.v1 | [1.300.1034-alpha04](gShell.Gmail.v1) | ![Built][shieldBuilt] |
+| Gmail.v1 | [1.300.1034-alpha07](gShell.Gmail.v1) | ![Built][shieldBuilt] |
 | GroupsMigration.v1 | - | ![NA][shieldNA] |
 | Groupssettings.v1 | - | ![NA][shieldNA] |
 | Iam.v1 | - | ![NA][shieldNA] |
+<sub>[Back To Top](#topofpage)</sub>
 
 | Google API | Most Recent <br>Successful Version | Most Recent <br>Build Status |
 | ---------------------------------------- | :------------: | :------------: |
@@ -168,6 +184,7 @@ Below is the list of APIs that have been processed by the [gShell Api Generator]
 | Monitoring.v3 | - | ![NA][shieldNA] |
 | Oauth2.v1 | - | ![NA][shieldNA] |
 | Oauth2.v2 | - | ![NA][shieldNA] |
+<sub>[Back To Top](#topofpage)</sub>
 
 | Google API | Most Recent <br>Successful Version | Most Recent <br>Build Status |
 | ---------------------------------------- | :------------: | :------------: |
@@ -186,6 +203,7 @@ Below is the list of APIs that have been processed by the [gShell Api Generator]
 | Prediction.v1_4 | - | ![NA][shieldNA] |
 | Prediction.v1_5 | - | ![NA][shieldNA] |
 | Prediction.v1_6 | - | ![NA][shieldNA] |
+<sub>[Back To Top](#topofpage)</sub>
 
 | Google API | Most Recent <br>Successful Version | Most Recent <br>Build Status |
 | ---------------------------------------- | :------------: | :------------: |
@@ -204,6 +222,7 @@ Below is the list of APIs that have been processed by the [gShell Api Generator]
 | Runtimeconfig.v1beta1 | - | ![NA][shieldNA] |
 | Safebrowsing.v4 | - | ![NA][shieldNA] |
 | Script.v1 | - | ![NA][shieldNA] |
+<sub>[Back To Top](#topofpage)</sub>
 
 | Google API | Most Recent <br>Successful Version | Most Recent <br>Build Status |
 | ---------------------------------------- | :------------: | :------------: |
@@ -222,6 +241,7 @@ Below is the list of APIs that have been processed by the [gShell Api Generator]
 | Speech.v1 | - | ![NA][shieldNA] |
 | Speech.v1beta1 | - | ![NA][shieldNA] |
 | SQLAdmin.v1beta3 | - | ![NA][shieldNA] |
+<sub>[Back To Top](#topofpage)</sub>
 
 | Google API | Most Recent <br>Successful Version | Most Recent <br>Build Status |
 | ---------------------------------------- | :------------: | :------------: |
@@ -240,6 +260,7 @@ Below is the list of APIs that have been processed by the [gShell Api Generator]
 | Testing.v1 | - | ![NA][shieldNA] |
 | ToolResults.v1beta3 | - | ![NA][shieldNA] |
 | TPU.v1alpha1 | - | ![NA][shieldNA] |
+<sub>[Back To Top](#topofpage)</sub>
 
 | Google API | Most Recent <br>Successful Version | Most Recent <br>Build Status |
 | ---------------------------------------- | :------------: | :------------: |
@@ -255,3 +276,4 @@ Below is the list of APIs that have been processed by the [gShell Api Generator]
 | YouTubeAnalytics.v1 | - | ![NA][shieldNA] |
 | YouTubeAnalytics.v1beta1 | - | ![NA][shieldNA] |
 | YouTubeReporting.v1 | - | ![NA][shieldNA] |
+<sub>[Back To Top](#topofpage)</sub>
