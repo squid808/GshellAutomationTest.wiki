@@ -9,9 +9,10 @@
 ## SYNTAX
 
 ```
-New-GGmailLabelObj [[-Id] <String>] [[-LabelListVisibility] <String>] [[-MessageListVisibility] <String>]
- [[-MessagesTotal] <Int32>] [[-MessagesUnread] <Int32>] [[-Name] <String>] [[-ThreadsTotal] <Int32>]
- [[-ThreadsUnread] <Int32>] [[-Type] <String>] [-WhatIf] [-Confirm] [<CommonParameters>]
+New-GGmailLabelObj [[-Color] <LabelColor>] [[-Id] <String>] [[-LabelListVisibility] <String>]
+ [[-MessageListVisibility] <String>] [[-MessagesTotal] <Int32>] [[-MessagesUnread] <Int32>] [[-Name] <String>]
+ [[-ThreadsTotal] <Int32>] [[-ThreadsUnread] <Int32>] [[-Type] <String>] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```  
 <sub>[Back To Top](#topofpage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[API Modules Index|ModulesIndex]]</sub>
 
@@ -34,6 +35,22 @@ PS C:\> {{ Add example code here }}
 
 ## PARAMETERS
 
+### -Color
+The color to assign to the label.
+Color is only available for labels that have their type set to user.
+
+```yaml
+Type: LabelColor
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 0
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
 ### -Id
 The immutable ID of the label.
 
@@ -43,7 +60,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 0
+Position: 1
 Default value: None
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
@@ -58,7 +75,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 1
+Position: 2
 Default value: None
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
@@ -73,7 +90,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 2
+Position: 3
 Default value: None
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
@@ -88,7 +105,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 3
+Position: 4
 Default value: None
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
@@ -103,7 +120,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 4
+Position: 5
 Default value: None
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
@@ -118,7 +135,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 5
+Position: 6
 Default value: None
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
@@ -133,7 +150,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 6
+Position: 7
 Default value: None
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
@@ -148,7 +165,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 7
+Position: 8
 Default value: None
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
@@ -167,7 +184,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: 8
+Position: 9
 Default value: None
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
@@ -212,7 +229,8 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ## INPUTS
 
-### System.String
+### Google.Apis.Gmail.v1.Data.LabelColor
+System.String
 System.Nullable`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]
   
 <sub>[Back To Top](#topofpage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[API Modules Index|ModulesIndex]]</sub>

@@ -1,0 +1,328 @@
+# <a name="topofpage"></a>Create-GDnsV1ManagedZones
+[Synopsis](#synopsis) | [Syntax](#syntax) | [Description](#description) | [Examples](#examples) | [Parameters](#parameters) | [Inputs](#inputs) | [Outputs](#outputs) | [Notes](#notes) | [Related Links](#related-links)
+
+## SYNOPSIS
+Create a new ManagedZone.  
+<sub>[Back To Top](#topofpage) | [[gShell.Dns.v1 Index|gShell.Dns.v1]] | [[API Modules Index|ModulesIndex]]</sub>
+
+
+## SYNTAX
+
+### WithBody (Default)
+```
+Create-GDnsV1ManagedZones [-Project] <String> [-Body] <ManagedZone>
+ [-StandardQueryParams <DnsStandardQueryParameters>] [[-TargetUserEmail] <String>] [[-GAuthId] <String>]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
+```
+
+### NoBody
+```
+Create-GDnsV1ManagedZones [-Project] <String> [-CreationTime <String>] [-Description <String>]
+ [-DnsName <String>] [-Id <UInt64>] [-Kind <String>] [-Name <String>] [-NameServerSet <String>]
+ [-NameServers <System.Collections.Generic.IList`1[System.String]>]
+ [-StandardQueryParams <DnsStandardQueryParameters>] [[-TargetUserEmail] <String>] [[-GAuthId] <String>]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
+```  
+<sub>[Back To Top](#topofpage) | [[gShell.Dns.v1 Index|gShell.Dns.v1]] | [[API Modules Index|ModulesIndex]]</sub>
+
+
+## DESCRIPTION
+Create a new ManagedZone.  
+<sub>[Back To Top](#topofpage) | [[gShell.Dns.v1 Index|gShell.Dns.v1]] | [[API Modules Index|ModulesIndex]]</sub>
+
+
+## EXAMPLES
+
+### EXAMPLE 1
+```
+PS C:\> Create-GDnsV1ManagedZones -Project $SomeProjectStringObj -Body (New-GDnsManagedZoneObj...)
+```
+
+This automatically generated example shows a minimal way to call this cmdlet.
+
+### EXAMPLE 2
+```
+PS C:\> Create-GDnsV1ManagedZones -Project $SomeProjectStringObj
+```
+
+This automatically generated example shows a minimal way to call this cmdlet.  
+<sub>[Back To Top](#topofpage) | [[gShell.Dns.v1 Index|gShell.Dns.v1]] | [[API Modules Index|ModulesIndex]]</sub>
+
+
+## PARAMETERS
+
+### -Body
+An object of type Google.Apis.Dns.v1.Data.ManagedZone
+
+```yaml
+Type: ManagedZone
+Parameter Sets: WithBody
+Aliases:
+
+Required: True
+Position: 0
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -CreationTime
+The time that this resource was created on the server.
+This is in RFC3339 text format.
+Output only.
+
+```yaml
+Type: String
+Parameter Sets: NoBody
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -Description
+A mutable string of at most 1024 characters associated with this resource for the user's convenience.
+Has no effect on the managed zone's function.
+
+```yaml
+Type: String
+Parameter Sets: NoBody
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -DnsName
+The DNS name of this managed zone, for instance 'example.com.'.
+
+```yaml
+Type: String
+Parameter Sets: NoBody
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Id
+Unique identifier for the resource; defined by the server (output only)
+
+```yaml
+Type: UInt64
+Parameter Sets: NoBody
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -Kind
+Identifies what kind of resource this is.
+Value: the fixed string 'dns#managedZone'.
+
+```yaml
+Type: String
+Parameter Sets: NoBody
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -Name
+User assigned name for this resource.
+Must be unique within the project.
+The name must be 1-63 characters long, must begin with a letter, end with a letter or digit, and only contain lowercase letters, digits or dashes.
+
+```yaml
+Type: String
+Parameter Sets: NoBody
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -NameServers
+Delegate your managed_zone to these virtual name servers; defined by the server (output only)
+
+```yaml
+Type: System.Collections.Generic.IList`1[System.String]
+Parameter Sets: NoBody
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -NameServerSet
+Optionally specifies the NameServerSet for this ManagedZone.
+A NameServerSet is a set of DNS name servers that all host the same ManagedZones.
+Most users will leave this field unset.
+
+```yaml
+Type: String
+Parameter Sets: NoBody
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -Project
+Identifies the project addressed by this request.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: 2
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+The standard query parameters for this Api, created with New-GDnsStandardQueryParameters or by creating a new object of type gShell.Dns.v1.DnsStandardQueryParameters
+
+```yaml
+Type: DnsStandardQueryParameters
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -TargetUserEmail
+The email account to be targeted by the service account.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases: ServiceAccountTarget
+
+Required: False
+Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Confirm
+Prompts you for confirmation before running the cmdlet.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: cf
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -WhatIf
+Shows what would happen if the cmdlet runs.
+The cmdlet is not run.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: wi
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### CommonParameters
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
+For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).  
+<sub>[Back To Top](#topofpage) | [[gShell.Dns.v1 Index|gShell.Dns.v1]] | [[API Modules Index|ModulesIndex]]</sub>
+
+
+## INPUTS
+
+### Google.Apis.Dns.v1.Data.ManagedZone
+An object of type Google.Apis.Dns.v1.Data.ManagedZone
+
+### System.String
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
+
+### System.String
+Identifies the project addressed by this request.
+
+### System.String
+The email account to be targeted by the service account.  
+<sub>[Back To Top](#topofpage) | [[gShell.Dns.v1 Index|gShell.Dns.v1]] | [[API Modules Index|ModulesIndex]]</sub>
+
+
+## OUTPUTS  
+<sub>[Back To Top](#topofpage) | [[gShell.Dns.v1 Index|gShell.Dns.v1]] | [[API Modules Index|ModulesIndex]]</sub>
+
+
+## NOTES
+Part of the gShell Project, relating to the Google Directory API; see Related Links or use the -Online parameter.  
+<sub>[Back To Top](#topofpage) | [[gShell.Dns.v1 Index|gShell.Dns.v1]] | [[API Modules Index|ModulesIndex]]</sub>
+
+
+## RELATED LINKS
+
+[[Delete-GDnsV1ManagedZones]]  
+[[Get-GDnsV1ManagedZones]]  
+[[List-GDnsV1ManagedZones]]
+
+<sub>[Back To Top](#topofpage) | [[gShell.Dns.v1 Index|gShell.Dns.v1]] | [[API Modules Index|ModulesIndex]]</sub>
+
+
+

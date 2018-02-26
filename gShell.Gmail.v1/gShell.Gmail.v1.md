@@ -3,11 +3,11 @@
 ## Description
 Access Gmail mailboxes including sending user email.
 
-## Version: 1.300.1034-alpha07
-This document is representative of gShell.Gmail.v1 (version 1.300.1034-alpha07), which is based on version 1.30.0.1034 of the Google.Apis.Gmail.v1 Client Library [available in Nuget](https://www.nuget.org/packages/Google.Apis.Gmail.v1/1.30.0.1034).
+## Version: 1.322.1139-alpha01
+This document is representative of gShell.Gmail.v1 (version 1.322.1139-alpha01), which is based on version 1.32.2.1139 of the Google.Apis.Gmail.v1 Client Library [available in Nuget](https://www.nuget.org/packages/Google.Apis.Gmail.v1/1.32.2.1139).
 
 ## Installation
-For installation, please visit [gShell.Gmail.v1 in the PowerShell Gallery](https://www.powershellgallery.com/packages/gShell.Gmail.v1/1.300.1034-alpha07).
+For installation, please visit [gShell.Gmail.v1 in the PowerShell Gallery](https://www.powershellgallery.com/packages/gShell.Gmail.v1/1.322.1139-alpha01).
 
 # <a name="methodcmdlets"></a>Cmdlet Index
 ## <a name="Users"></a>Users
@@ -155,6 +155,7 @@ These cmdlets provide easier access to objects you may need above.
 * [[New-GGmailFilterObj]]  
 * [[New-GGmailForwardingAddressObj]]  
 * [[New-GGmailImapSettingsObj]]  
+* [[New-GGmailLabelColorObj]]  
 * [[New-GGmailLabelObj]]  
 * [[New-GGmailMessageObj]]  
 * [[New-GGmailMessagePartBodyObj]]  

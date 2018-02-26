@@ -1,0 +1,179 @@
+# Get-GBloggerV3Pages
+
+## SYNOPSIS
+Gets one blog page by ID.
+
+## SYNTAX
+
+```
+Get-GBloggerV3Pages [-BlogId] <String> [-PageId] <String> [[-View] <ViewEnum>]
+ [-StandardQueryParams <BloggerStandardQueryParameters>] [[-TargetUserEmail] <String>] [[-GAuthId] <String>]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
+```
+
+## DESCRIPTION
+Gets one blog page by ID.
+
+## EXAMPLES
+
+### EXAMPLE 1
+```
+PS C:\> Get-GBloggerV3Pages -BlogId $SomeBlogIdStringObj -PageId $SomePageIdStringObj
+```
+
+This automatically generated example shows a minimal way to call this cmdlet.
+
+## PARAMETERS
+
+### -BlogId
+ID of the blog containing the page.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: 0
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -GAuthId
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -PageId
+The ID of the page to get.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: 2
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -StandardQueryParams
+The standard query parameters for this Api, created with New-GBloggerStandardQueryParameters or by creating a new object of type gShell.Blogger.v3.BloggerStandardQueryParameters
+
+```yaml
+Type: BloggerStandardQueryParameters
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -TargetUserEmail
+The email account to be targeted by the service account.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases: ServiceAccountTarget
+
+Required: False
+Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -View
+Description for object of type Google.Apis.Blogger.v3.PagesResource.GetRequest.ViewEnum is unavailable.
+
+```yaml
+Type: ViewEnum
+Parameter Sets: (All)
+Aliases:
+Accepted values: ADMIN, AUTHOR, READER
+
+Required: False
+Position: 4
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -Confirm
+Prompts you for confirmation before running the cmdlet.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: cf
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -WhatIf
+Shows what would happen if the cmdlet runs.
+The cmdlet is not run.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: wi
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### CommonParameters
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable.
+For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+
+## INPUTS
+
+### System.String
+ID of the blog containing the page.
+
+### System.String
+The GAuthId representing the gShell auth credentials this cmdlet should use to run.
+
+### System.String
+The ID of the page to get.
+
+### System.String
+The email account to be targeted by the service account.
+
+### Google.Apis.Blogger.v3.PagesResource.GetRequest.ViewEnum
+Description for object of type Google.Apis.Blogger.v3.PagesResource.GetRequest.ViewEnum is unavailable.
+
+## OUTPUTS
+
+## NOTES
+Part of the gShell Project, relating to the Google Directory API; see Related Links or use the -Online parameter.
+
+## RELATED LINKS
+
+[[Getting started with gShell]](https://github.com/squid808/gShell/wiki/Getting-Started)
+

@@ -172,8 +172,8 @@ For more information, see about_CommonParameters (http://go.microsoft.com/fwlink
 
 ### Google.Apis.Gmail.v1.Data.MessagePartBody
 System.String
-System.Collections.Generic.IList`1[[Google.Apis.Gmail.v1.Data.MessagePartHeader, Google.Apis.Gmail.v1, Version=1.30.0.1034, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab]]
-System.Collections.Generic.IList`1[[Google.Apis.Gmail.v1.Data.MessagePart, Google.Apis.Gmail.v1, Version=1.30.0.1034, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab]]
+System.Collections.Generic.IList`1[[Google.Apis.Gmail.v1.Data.MessagePartHeader, Google.Apis.Gmail.v1, Version=1.32.2.1139, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab]]
+System.Collections.Generic.IList`1[[Google.Apis.Gmail.v1.Data.MessagePart, Google.Apis.Gmail.v1, Version=1.32.2.1139, Culture=neutral, PublicKeyToken=4b01fa6e34db77ab]]
   
 <sub>[Back To Top](#topofpage) | [[gShell.Gmail.v1 Index|gShell.Gmail.v1]] | [[API Modules Index|ModulesIndex]]</sub>
 

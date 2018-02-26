@@ -17,9 +17,9 @@ Patch-GGmailV1UsersLabels [-UserId] <String> [-Id] <String> [-Body] <Label>
 
 ### NoBody
 ```
-Patch-GGmailV1UsersLabels [-UserId] <String> [-Id] <String> [-LabelId <String>] [-LabelListVisibility <String>]
- [-MessageListVisibility <String>] [-MessagesTotal <Int32>] [-MessagesUnread <Int32>] [-Name <String>]
- [-ThreadsTotal <Int32>] [-ThreadsUnread <Int32>] [-Type <String>]
+Patch-GGmailV1UsersLabels [-UserId] <String> [-Id] <String> [-Color <LabelColor>] [-LabelId <String>]
+ [-LabelListVisibility <String>] [-MessageListVisibility <String>] [-MessagesTotal <Int32>]
+ [-MessagesUnread <Int32>] [-Name <String>] [-ThreadsTotal <Int32>] [-ThreadsUnread <Int32>] [-Type <String>]
  [-StandardQueryParams <GmailStandardQueryParameters>] [[-TargetUserEmail] <String>] [[-GAuthId] <String>]
  [-WhatIf] [-Confirm] [<CommonParameters>]
 ```  
@@ -62,6 +62,22 @@ Aliases:
 
 Required: True
 Position: 0
+Default value: None
+Accept pipeline input: True (ByPropertyName)
+Accept wildcard characters: False
+```
+
+### -Color
+The color to assign to the label.
+Color is only available for labels that have their type set to user.
+
+```yaml
+Type: LabelColor
+Parameter Sets: NoBody
+Aliases:
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: True (ByPropertyName)
 Accept wildcard characters: False
